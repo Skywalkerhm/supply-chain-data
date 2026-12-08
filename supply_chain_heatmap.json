@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08 05:49 HKT",
+  "updated": "2026-12-09 04:22 HKT",
   "stocks": [
     {
       "ticker": "5706.T",
@@ -9,9 +9,9 @@
       "change_pct": -4.52,
       "mtd_pct": -5.95,
       "ytd_pct": -29.82,
-      "pe": 2.0,
+      "pe": 2.1,
       "pe_type": "forward",
-      "mkt_cap_b": 700.6,
+      "mkt_cap_b": 735.5,
       "currency": "JPY"
     },
     {
@@ -22,9 +22,9 @@
       "change_pct": -4.91,
       "mtd_pct": -1.43,
       "ytd_pct": 102.16,
-      "pe": 6.8,
+      "pe": 7.0,
       "pe_type": "forward",
-      "mkt_cap_b": 1410.2,
+      "mkt_cap_b": 1460.9,
       "currency": "JPY"
     },
     {
@@ -35,9 +35,9 @@
       "change_pct": -4.63,
       "mtd_pct": -10.57,
       "ytd_pct": 48.08,
-      "pe": 15.9,
+      "pe": 16.2,
       "pe_type": "forward",
-      "mkt_cap_b": 33.3,
+      "mkt_cap_b": 34.0,
       "currency": "CNY"
     },
     {
@@ -48,9 +48,9 @@
       "change_pct": -4.87,
       "mtd_pct": -13.63,
       "ytd_pct": 84.21,
-      "pe": 315.5,
+      "pe": 324.7,
       "pe_type": "forward",
-      "mkt_cap_b": 52.3,
+      "mkt_cap_b": 53.8,
       "currency": "CNY"
     },
     {
@@ -61,9 +61,9 @@
       "change_pct": -5.67,
       "mtd_pct": -10.61,
       "ytd_pct": -42.02,
-      "pe": 98.8,
+      "pe": 103.6,
       "pe_type": "trailing",
-      "mkt_cap_b": 9.0,
+      "mkt_cap_b": 9.4,
       "currency": "CNY"
     },
     {
@@ -74,9 +74,9 @@
       "change_pct": -10.0,
       "mtd_pct": 0.35,
       "ytd_pct": 4.45,
-      "pe": 13.7,
+      "pe": 13.8,
       "pe_type": "forward",
-      "mkt_cap_b": 72.7,
+      "mkt_cap_b": 73.4,
       "currency": "TWD"
     },
     {
@@ -87,9 +87,9 @@
       "change_pct": 0.0,
       "mtd_pct": -5.18,
       "ytd_pct": -14.66,
-      "pe": -42.1,
+      "pe": -45.2,
       "pe_type": "forward",
-      "mkt_cap_b": 542.8,
+      "mkt_cap_b": 583.7,
       "currency": "KRW"
     },
     {
@@ -100,9 +100,9 @@
       "change_pct": -3.35,
       "mtd_pct": -2.72,
       "ytd_pct": 18.68,
-      "pe": 8.1,
+      "pe": 8.2,
       "pe_type": "forward",
-      "mkt_cap_b": 436.4,
+      "mkt_cap_b": 439.9,
       "currency": "JPY"
     },
     {
@@ -113,9 +113,9 @@
       "change_pct": -1.89,
       "mtd_pct": 2.32,
       "ytd_pct": 21.01,
-      "pe": 16.3,
+      "pe": 16.1,
       "pe_type": "forward",
-      "mkt_cap_b": 2178.1,
+      "mkt_cap_b": 2154.8,
       "currency": "JPY"
     },
     {
@@ -126,9 +126,9 @@
       "change_pct": -3.06,
       "mtd_pct": -7.88,
       "ytd_pct": -8.81,
-      "pe": 14.9,
+      "pe": 15.4,
       "pe_type": "forward",
-      "mkt_cap_b": 58.2,
+      "mkt_cap_b": 60.0,
       "currency": "CNY"
     },
     {
@@ -139,9 +139,9 @@
       "change_pct": -6.02,
       "mtd_pct": -3.38,
       "ytd_pct": 103.55,
-      "pe": 27.0,
+      "pe": 27.5,
       "pe_type": "forward",
-      "mkt_cap_b": 67.8,
+      "mkt_cap_b": 69.0,
       "currency": "CNY"
     },
     {
@@ -152,9 +152,9 @@
       "change_pct": -4.17,
       "mtd_pct": -7.15,
       "ytd_pct": -36.96,
-      "pe": 37.1,
+      "pe": 38.1,
       "pe_type": "forward",
-      "mkt_cap_b": 33.2,
+      "mkt_cap_b": 34.1,
       "currency": "CNY"
     },
     {
@@ -165,9 +165,9 @@
       "change_pct": -4.49,
       "mtd_pct": -8.6,
       "ytd_pct": 161.25,
-      "pe": 53.8,
+      "pe": 55.5,
       "pe_type": "trailing",
-      "mkt_cap_b": 68.9,
+      "mkt_cap_b": 71.2,
       "currency": "CNY"
     },
     {
@@ -178,9 +178,9 @@
       "change_pct": -1.33,
       "mtd_pct": -9.5,
       "ytd_pct": 67.76,
-      "pe": 9.0,
+      "pe": 9.1,
       "pe_type": "forward",
-      "mkt_cap_b": 113.2,
+      "mkt_cap_b": 115.1,
       "currency": "CNY"
     },
     {
@@ -191,9 +191,9 @@
       "change_pct": -0.88,
       "mtd_pct": -0.1,
       "ytd_pct": 14.13,
-      "pe": 11.4,
+      "pe": 11.6,
       "pe_type": "forward",
-      "mkt_cap_b": 614.9,
+      "mkt_cap_b": 627.2,
       "currency": "JPY"
     },
     {
@@ -204,9 +204,9 @@
       "change_pct": -4.04,
       "mtd_pct": -10.05,
       "ytd_pct": -7.64,
-      "pe": 13.6,
+      "pe": 14.1,
       "pe_type": "forward",
-      "mkt_cap_b": 21.9,
+      "mkt_cap_b": 22.6,
       "currency": "CNY"
     },
     {
@@ -217,9 +217,9 @@
       "change_pct": -6.08,
       "mtd_pct": -3.4,
       "ytd_pct": 102.34,
-      "pe": 53.0,
+      "pe": 55.1,
       "pe_type": "forward",
-      "mkt_cap_b": 2505.1,
+      "mkt_cap_b": 2605.6,
       "currency": "JPY"
     },
     {
@@ -230,9 +230,9 @@
       "change_pct": -2.53,
       "mtd_pct": -2.55,
       "ytd_pct": 40.83,
-      "pe": 25.7,
+      "pe": 26.4,
       "pe_type": "forward",
-      "mkt_cap_b": 624.9,
+      "mkt_cap_b": 641.7,
       "currency": "JPY"
     },
     {
@@ -243,9 +243,9 @@
       "change_pct": -9.96,
       "mtd_pct": 1.51,
       "ytd_pct": 145.8,
-      "pe": 14.3,
+      "pe": 14.2,
       "pe_type": "forward",
-      "mkt_cap_b": 1442.2,
+      "mkt_cap_b": 1426.1,
       "currency": "TWD"
     },
     {
@@ -256,9 +256,9 @@
       "change_pct": -9.9,
       "mtd_pct": 18.12,
       "ytd_pct": 369.11,
-      "pe": 9.9,
+      "pe": 8.9,
       "pe_type": "forward",
-      "mkt_cap_b": 192.0,
+      "mkt_cap_b": 186.9,
       "currency": "TWD"
     },
     {
@@ -269,9 +269,9 @@
       "change_pct": -9.9,
       "mtd_pct": -6.75,
       "ytd_pct": 52.22,
-      "pe": 8.3,
+      "pe": 7.7,
       "pe_type": "forward",
-      "mkt_cap_b": 223.4,
+      "mkt_cap_b": 207.5,
       "currency": "TWD"
     },
     {
@@ -282,9 +282,9 @@
       "change_pct": -6.97,
       "mtd_pct": -12.48,
       "ytd_pct": -7.76,
-      "pe": 11.4,
+      "pe": 11.6,
       "pe_type": "forward",
-      "mkt_cap_b": 159.1,
+      "mkt_cap_b": 162.0,
       "currency": "CNY"
     },
     {
@@ -295,9 +295,9 @@
       "change_pct": -5.92,
       "mtd_pct": 2.34,
       "ytd_pct": 184.62,
-      "pe": 92.8,
+      "pe": 94.3,
       "pe_type": "forward",
-      "mkt_cap_b": 22.1,
+      "mkt_cap_b": 22.5,
       "currency": "CNY"
     },
     {
@@ -308,9 +308,9 @@
       "change_pct": -0.51,
       "mtd_pct": -9.36,
       "ytd_pct": 79.4,
-      "pe": 5.2,
+      "pe": 5.3,
       "pe_type": "forward",
-      "mkt_cap_b": 73.9,
+      "mkt_cap_b": 74.9,
       "currency": "HKD"
     },
     {
@@ -323,18 +323,18 @@
       "ytd_pct": 52.94,
       "pe": 18.1,
       "pe_type": "forward",
-      "mkt_cap_b": 7129.1,
+      "mkt_cap_b": 7119.7,
       "currency": "JPY"
     },
     {
       "ticker": "ROG",
       "name": "Rogers",
       "sector": "ccl",
-      "price": 119.29,
-      "change_pct": -2.92,
-      "mtd_pct": 0.06,
-      "ytd_pct": 30.27,
-      "pe": 25.4,
+      "price": 119.78,
+      "change_pct": 0.41,
+      "mtd_pct": 0.47,
+      "ytd_pct": 30.81,
+      "pe": 25.5,
       "pe_type": "forward",
       "mkt_cap_b": 2.1,
       "currency": "USD"
@@ -347,9 +347,9 @@
       "change_pct": -5.65,
       "mtd_pct": -10.88,
       "ytd_pct": -6.62,
-      "pe": 12.9,
+      "pe": 13.0,
       "pe_type": "forward",
-      "mkt_cap_b": 108.4,
+      "mkt_cap_b": 109.9,
       "currency": "CNY"
     },
     {
@@ -360,9 +360,9 @@
       "change_pct": -9.9,
       "mtd_pct": 0.0,
       "ytd_pct": 223.39,
-      "pe": 16.3,
+      "pe": 15.5,
       "pe_type": "forward",
-      "mkt_cap_b": 1166.5,
+      "mkt_cap_b": 1112.3,
       "currency": "TWD"
     },
     {
@@ -375,7 +375,7 @@
       "ytd_pct": 14.63,
       "pe": 11.6,
       "pe_type": "forward",
-      "mkt_cap_b": 406.4,
+      "mkt_cap_b": 409.0,
       "currency": "TWD"
     },
     {
@@ -386,9 +386,9 @@
       "change_pct": -7.38,
       "mtd_pct": -6.1,
       "ytd_pct": 54.39,
-      "pe": 10.5,
+      "pe": 10.7,
       "pe_type": "forward",
-      "mkt_cap_b": 250.7,
+      "mkt_cap_b": 255.2,
       "currency": "TWD"
     },
     {
@@ -399,9 +399,9 @@
       "change_pct": -8.43,
       "mtd_pct": -18.69,
       "ytd_pct": 7.22,
-      "pe": 13.9,
+      "pe": 14.5,
       "pe_type": "forward",
-      "mkt_cap_b": 150.8,
+      "mkt_cap_b": 156.8,
       "currency": "CNY"
     },
     {
@@ -412,9 +412,9 @@
       "change_pct": -6.23,
       "mtd_pct": -15.33,
       "ytd_pct": -56.78,
-      "pe": 10.3,
+      "pe": 10.5,
       "pe_type": "forward",
-      "mkt_cap_b": 121.4,
+      "mkt_cap_b": 123.3,
       "currency": "CNY"
     },
     {
@@ -425,9 +425,9 @@
       "change_pct": -7.03,
       "mtd_pct": -21.7,
       "ytd_pct": -19.18,
-      "pe": 15.1,
+      "pe": 15.4,
       "pe_type": "forward",
-      "mkt_cap_b": 66.2,
+      "mkt_cap_b": 67.4,
       "currency": "CNY"
     },
     {
@@ -438,9 +438,9 @@
       "change_pct": -7.44,
       "mtd_pct": -10.06,
       "ytd_pct": -3.63,
-      "pe": 16.0,
+      "pe": 16.5,
       "pe_type": "forward",
-      "mkt_cap_b": 151.6,
+      "mkt_cap_b": 156.2,
       "currency": "CNY"
     },
     {
@@ -451,9 +451,9 @@
       "change_pct": -4.08,
       "mtd_pct": 3.66,
       "ytd_pct": 72.95,
-      "pe": 18.8,
+      "pe": 19.2,
       "pe_type": "forward",
-      "mkt_cap_b": 3312.7,
+      "mkt_cap_b": 3376.6,
       "currency": "JPY"
     },
     {
@@ -477,9 +477,9 @@
       "change_pct": -1.77,
       "mtd_pct": 0.19,
       "ytd_pct": 30.0,
-      "pe": 18.4,
+      "pe": 18.7,
       "pe_type": "forward",
-      "mkt_cap_b": 4055.0,
+      "mkt_cap_b": 4121.6,
       "currency": "JPY"
     },
     {
@@ -490,9 +490,9 @@
       "change_pct": -10.0,
       "mtd_pct": -9.64,
       "ytd_pct": 180.67,
-      "pe": 12.6,
+      "pe": 12.4,
       "pe_type": "forward",
-      "mkt_cap_b": 436.2,
+      "mkt_cap_b": 428.4,
       "currency": "TWD"
     },
     {
@@ -503,9 +503,9 @@
       "change_pct": -9.77,
       "mtd_pct": -4.27,
       "ytd_pct": 28.61,
-      "pe": 10.6,
+      "pe": 10.7,
       "pe_type": "forward",
-      "mkt_cap_b": 76.9,
+      "mkt_cap_b": 77.4,
       "currency": "TWD"
     },
     {
@@ -529,9 +529,9 @@
       "change_pct": -0.62,
       "mtd_pct": 4.81,
       "ytd_pct": 276.08,
-      "pe": 18.8,
+      "pe": 19.0,
       "pe_type": "forward",
-      "mkt_cap_b": 72449.8,
+      "mkt_cap_b": 73129.7,
       "currency": "KRW"
     },
     {
@@ -542,9 +542,9 @@
       "change_pct": -5.87,
       "mtd_pct": -5.02,
       "ytd_pct": 114.59,
-      "pe": 10.7,
+      "pe": 10.9,
       "pe_type": "forward",
-      "mkt_cap_b": 3960.3,
+      "mkt_cap_b": 4042.6,
       "currency": "KRW"
     },
     {
@@ -555,22 +555,22 @@
       "change_pct": -1.92,
       "mtd_pct": 2.25,
       "ytd_pct": 74.67,
-      "pe": 12.0,
+      "pe": 12.5,
       "pe_type": "forward",
-      "mkt_cap_b": 4213.7,
+      "mkt_cap_b": 4409.5,
       "currency": "KRW"
     },
     {
       "ticker": "ATS.VI",
       "name": "AT&S",
       "sector": "ic_sub",
-      "price": 101.2,
-      "change_pct": -3.62,
-      "mtd_pct": -7.83,
-      "ytd_pct": 214.29,
-      "pe": 7.0,
+      "price": 102.2,
+      "change_pct": 0.99,
+      "mtd_pct": -6.92,
+      "ytd_pct": 217.39,
+      "pe": 7.1,
       "pe_type": "forward",
-      "mkt_cap_b": 3.9,
+      "mkt_cap_b": 4.0,
       "currency": "EUR"
     },
     {
@@ -581,9 +581,9 @@
       "change_pct": -2.8,
       "mtd_pct": -1.69,
       "ytd_pct": 54.87,
-      "pe": 30.3,
+      "pe": 30.7,
       "pe_type": "forward",
-      "mkt_cap_b": 101.7,
+      "mkt_cap_b": 103.2,
       "currency": "CNY"
     },
     {
@@ -594,9 +594,9 @@
       "change_pct": -2.22,
       "mtd_pct": -5.07,
       "ytd_pct": 11.27,
-      "pe": 53.0,
+      "pe": 54.6,
       "pe_type": "forward",
-      "mkt_cap_b": 66.8,
+      "mkt_cap_b": 68.7,
       "currency": "CNY"
     },
     {
@@ -607,19 +607,19 @@
       "change_pct": -6.59,
       "mtd_pct": 3.48,
       "ytd_pct": 42.11,
-      "pe": 42.2,
+      "pe": 45.1,
       "pe_type": "forward",
-      "mkt_cap_b": 51.1,
+      "mkt_cap_b": 54.5,
       "currency": "CNY"
     },
     {
       "ticker": "AXTI",
       "name": "AXT Inc",
       "sector": "optical_chip",
-      "price": 33.72,
-      "change_pct": -8.12,
-      "mtd_pct": -11.17,
-      "ytd_pct": 106.24,
+      "price": 33.74,
+      "change_pct": 0.06,
+      "mtd_pct": -11.12,
+      "ytd_pct": 106.36,
       "pe": 13.2,
       "pe_type": "forward",
       "mkt_cap_b": 2.2,
@@ -629,11 +629,11 @@
       "ticker": "IQE.L",
       "name": "IQE",
       "sector": "optical_chip",
-      "price": 26.65,
-      "change_pct": -1.66,
-      "mtd_pct": -5.16,
-      "ytd_pct": 433.0,
-      "pe": 8883.3,
+      "price": 26.3,
+      "change_pct": -1.31,
+      "mtd_pct": -6.41,
+      "ytd_pct": 426.0,
+      "pe": 8766.7,
       "pe_type": "forward",
       "mkt_cap_b": 0.4,
       "currency": "GBp"
@@ -646,9 +646,9 @@
       "change_pct": -1.33,
       "mtd_pct": -3.21,
       "ytd_pct": 3.34,
-      "pe": 11.8,
+      "pe": 12.3,
       "pe_type": "trailing",
-      "mkt_cap_b": 1793.4,
+      "mkt_cap_b": 1881.5,
       "currency": "JPY"
     },
     {
@@ -659,9 +659,9 @@
       "change_pct": -9.91,
       "mtd_pct": -0.63,
       "ytd_pct": 108.34,
-      "pe": 31.7,
+      "pe": 33.6,
       "pe_type": "forward",
-      "mkt_cap_b": 58.6,
+      "mkt_cap_b": 62.2,
       "currency": "TWD"
     },
     {
@@ -685,48 +685,48 @@
       "change_pct": 2.65,
       "mtd_pct": -4.15,
       "ytd_pct": 126.86,
-      "pe": 50.0,
+      "pe": 50.1,
       "pe_type": "forward",
-      "mkt_cap_b": 47.0,
+      "mkt_cap_b": 47.1,
       "currency": "CNY"
     },
     {
       "ticker": "AVGO",
       "name": "Broadcom",
       "sector": "optical_chip",
-      "price": 310.22,
-      "change_pct": -2.19,
-      "mtd_pct": -4.34,
-      "ytd_pct": -9.87,
-      "pe": 16.0,
+      "price": 310.78,
+      "change_pct": 0.18,
+      "mtd_pct": -4.17,
+      "ytd_pct": -9.71,
+      "pe": 16.1,
       "pe_type": "forward",
-      "mkt_cap_b": 1480.9,
+      "mkt_cap_b": 1483.4,
       "currency": "USD"
     },
     {
       "ticker": "MRVL",
       "name": "Marvell",
       "sector": "optical_chip",
-      "price": 146.71,
-      "change_pct": -3.42,
-      "mtd_pct": 1.23,
-      "ytd_pct": 72.93,
+      "price": 147.46,
+      "change_pct": 0.51,
+      "mtd_pct": 1.75,
+      "ytd_pct": 73.82,
       "pe": 16.8,
       "pe_type": "forward",
-      "mkt_cap_b": 132.0,
+      "mkt_cap_b": 132.7,
       "currency": "USD"
     },
     {
       "ticker": "LITE",
       "name": "Lumentum",
       "sector": "optical_chip",
-      "price": 552.29,
-      "change_pct": -4.43,
-      "mtd_pct": 0.28,
-      "ytd_pct": 49.84,
-      "pe": 13.8,
+      "price": 559.04,
+      "change_pct": 1.22,
+      "mtd_pct": 1.51,
+      "ytd_pct": 51.67,
+      "pe": 13.9,
       "pe_type": "forward",
-      "mkt_cap_b": 50.1,
+      "mkt_cap_b": 50.7,
       "currency": "USD"
     },
     {
@@ -737,9 +737,9 @@
       "change_pct": -7.7,
       "mtd_pct": -10.42,
       "ytd_pct": 65.31,
-      "pe": 27.8,
+      "pe": 28.7,
       "pe_type": "forward",
-      "mkt_cap_b": 91.0,
+      "mkt_cap_b": 93.9,
       "currency": "CNY"
     },
     {
@@ -750,9 +750,9 @@
       "change_pct": -5.81,
       "mtd_pct": -19.12,
       "ytd_pct": -8.61,
-      "pe": 18.4,
+      "pe": 19.5,
       "pe_type": "forward",
-      "mkt_cap_b": 144.1,
+      "mkt_cap_b": 152.7,
       "currency": "CNY"
     },
     {
@@ -763,9 +763,9 @@
       "change_pct": -4.91,
       "mtd_pct": 11.22,
       "ytd_pct": 52.9,
-      "pe": 25.5,
+      "pe": 25.9,
       "pe_type": "forward",
-      "mkt_cap_b": 88.2,
+      "mkt_cap_b": 89.7,
       "currency": "CNY"
     },
     {
@@ -776,9 +776,9 @@
       "change_pct": -6.55,
       "mtd_pct": -14.95,
       "ytd_pct": 23.86,
-      "pe": 364.0,
+      "pe": 370.0,
       "pe_type": "forward",
-      "mkt_cap_b": 48.6,
+      "mkt_cap_b": 49.4,
       "currency": "CNY"
     },
     {
@@ -789,9 +789,9 @@
       "change_pct": -6.97,
       "mtd_pct": -8.05,
       "ytd_pct": 10.59,
-      "pe": 815.4,
+      "pe": 843.7,
       "pe_type": "forward",
-      "mkt_cap_b": 24.4,
+      "mkt_cap_b": 25.3,
       "currency": "CNY"
     },
     {
@@ -802,9 +802,9 @@
       "change_pct": -6.91,
       "mtd_pct": -23.04,
       "ytd_pct": -32.67,
-      "pe": 6.2,
+      "pe": 6.7,
       "pe_type": "forward",
-      "mkt_cap_b": 482.5,
+      "mkt_cap_b": 491.2,
       "currency": "CNY"
     },
     {
@@ -815,22 +815,22 @@
       "change_pct": -8.08,
       "mtd_pct": -24.86,
       "ytd_pct": -41.23,
-      "pe": 5.2,
+      "pe": 5.3,
       "pe_type": "forward",
-      "mkt_cap_b": 251.9,
+      "mkt_cap_b": 258.3,
       "currency": "CNY"
     },
     {
       "ticker": "COHR",
       "name": "Coherent",
       "sector": "optical_mod",
-      "price": 238.95,
-      "change_pct": -2.19,
-      "mtd_pct": -1.52,
-      "ytd_pct": 29.46,
-      "pe": 15.2,
+      "price": 231.64,
+      "change_pct": -3.06,
+      "mtd_pct": -4.53,
+      "ytd_pct": 25.5,
+      "pe": 14.7,
       "pe_type": "forward",
-      "mkt_cap_b": 47.1,
+      "mkt_cap_b": 45.6,
       "currency": "USD"
     },
     {
@@ -841,9 +841,9 @@
       "change_pct": -4.34,
       "mtd_pct": -1.27,
       "ytd_pct": -11.53,
-      "pe": 26.8,
+      "pe": 27.3,
       "pe_type": "forward",
-      "mkt_cap_b": 70.5,
+      "mkt_cap_b": 71.7,
       "currency": "CNY"
     },
     {
@@ -854,20 +854,20 @@
       "change_pct": -8.76,
       "mtd_pct": -15.3,
       "ytd_pct": -27.37,
-      "pe": 191.0,
+      "pe": 198.9,
       "pe_type": "forward",
-      "mkt_cap_b": 37.7,
+      "mkt_cap_b": 39.2,
       "currency": "CNY"
     },
     {
       "ticker": "AAOI",
       "name": "AAOI",
       "sector": "optical_mod",
-      "price": 35.45,
-      "change_pct": -9.68,
-      "mtd_pct": -15.76,
-      "ytd_pct": 1.69,
-      "pe": 10.6,
+      "price": 35.17,
+      "change_pct": -0.79,
+      "mtd_pct": -16.42,
+      "ytd_pct": 0.89,
+      "pe": 10.5,
       "pe_type": "forward",
       "mkt_cap_b": 3.2,
       "currency": "USD"
@@ -876,11 +876,11 @@
       "ticker": "FN",
       "name": "Fabrinet",
       "sector": "optical_mod",
-      "price": 312.71,
-      "change_pct": -3.22,
-      "mtd_pct": -4.1,
-      "ytd_pct": -31.31,
-      "pe": 13.0,
+      "price": 314.22,
+      "change_pct": 0.48,
+      "mtd_pct": -3.63,
+      "ytd_pct": -30.98,
+      "pe": 13.1,
       "pe_type": "forward",
       "mkt_cap_b": 11.2,
       "currency": "USD"
@@ -893,9 +893,9 @@
       "change_pct": -4.33,
       "mtd_pct": 2.55,
       "ytd_pct": 115.76,
-      "pe": 16.6,
+      "pe": 17.2,
       "pe_type": "forward",
-      "mkt_cap_b": 205.3,
+      "mkt_cap_b": 212.6,
       "currency": "CNY"
     },
     {
@@ -906,35 +906,35 @@
       "change_pct": -5.88,
       "mtd_pct": -10.25,
       "ytd_pct": 52.58,
-      "pe": 8.3,
+      "pe": 8.7,
       "pe_type": "forward",
-      "mkt_cap_b": 92.8,
+      "mkt_cap_b": 97.2,
       "currency": "CNY"
     },
     {
       "ticker": "GLW",
       "name": "Corning",
       "sector": "optical_infra",
-      "price": 107.1,
-      "change_pct": -5.16,
-      "mtd_pct": -1.38,
-      "ytd_pct": 23.25,
-      "pe": 23.5,
+      "price": 106.64,
+      "change_pct": -0.43,
+      "mtd_pct": -1.8,
+      "ytd_pct": 22.72,
+      "pe": 23.4,
       "pe_type": "forward",
-      "mkt_cap_b": 92.3,
+      "mkt_cap_b": 91.8,
       "currency": "USD"
     },
     {
       "ticker": "INTC",
       "name": "Intel",
       "sector": "glass",
-      "price": 55.64,
-      "change_pct": -4.91,
-      "mtd_pct": -6.01,
-      "ytd_pct": 50.79,
-      "pe": 31.1,
+      "price": 55.19,
+      "change_pct": -0.81,
+      "mtd_pct": -6.77,
+      "ytd_pct": 49.57,
+      "pe": 30.8,
       "pe_type": "forward",
-      "mkt_cap_b": 295.7,
+      "mkt_cap_b": 293.0,
       "currency": "USD"
     }
   ]
